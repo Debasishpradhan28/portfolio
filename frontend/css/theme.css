@@ -115,6 +115,50 @@ button {
   transform-origin: center;
   animation: unfoldPaper 1.8s ease forwards;
 }
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 80px;
+}
+
+.hero-doodles {
+  position: relative;
+  width: 300px;
+  height: 300px;
+  opacity: 0.4;
+}
+
+.hero-doodles .circle {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  border: 2px dashed #1f1f1f;
+  border-radius: 50%;
+  top: 20px;
+  right: 40px;
+}
+
+.hero-doodles .line {
+  position: absolute;
+  width: 160px;
+  height: 3px;
+  background: #1f1f1f;
+  top: 160px;
+  right: 0;
+  transform: rotate(-12deg);
+}
+
+.hero-doodles .dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background: #1f1f1f;
+  border-radius: 50%;
+  bottom: 40px;
+  right: 120px;
+}
+
 
 /* crumpled look */
 @keyframes unfoldPaper {
