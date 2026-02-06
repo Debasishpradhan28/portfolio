@@ -1,0 +1,108 @@
+.draw-text {
+  position: relative;
+  display: inline-block;
+}
+
+.draw-text::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 3px;
+  background: #1f1f1f;
+  transform-origin: left;
+  animation: drawLine 1.2s ease forwards;
+}
+
+@keyframes drawLine {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(30px) rotate(-1deg);
+  transition: all 0.8s ease;
+}
+
+.reveal.active {
+  opacity: 1;
+  transform: translateY(0) rotate(0);
+}
+a {
+  position: relative;
+}
+
+a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 100%;
+  height: 2px;
+  background: #1f1f1f;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.3s ease;
+}
+
+a:hover::after {
+  transform: scaleX(1);
+}
+.pencil-cursor {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #1f1f1f;
+  border-radius: 50%;
+  position: fixed;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+}
+.hero h1 {
+  transform: rotate(-1deg);
+}
+section {
+  transform: rotate(0.3deg);
+}
+.reveal {
+  opacity: 0;
+  transform: translateY(30px) rotate(-2deg);
+  animation: reveal 1s ease forwards;
+}
+
+@keyframes reveal {
+  to {
+    opacity: 1;
+    transform: translateY(0) rotate(-1.2deg);
+  }
+}
+.next-hint {
+  margin-top: 120px;
+  font-family: 'Caveat', cursive;
+  font-size: 24px;
+}
+.write {
+  font-family: 'Caveat', cursive;
+  font-size: 52px;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 0;
+  animation: writeText 1.2s steps(30) forwards;
+  animation-delay: 1.6s;
+}
+
+.write.delay {
+  font-size: 18px;
+  margin-top: 10px;
+  animation-delay: 2.8s;
+}
+
+@keyframes writeText {
+  to {
+    width: 100%;
+  }
+}

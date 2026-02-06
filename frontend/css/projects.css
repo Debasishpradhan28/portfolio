@@ -1,0 +1,35 @@
+.projects {
+  max-width: 1000px;
+  margin: 120px auto;
+  padding: 40px;
+}
+
+.projects h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 52px;
+  margin-bottom: 40px;
+}
+
+.notes {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.note {
+  width: 220px;
+  height: 220px;
+  background: #fff3a0;
+  padding: 20px;
+  font-family: 'Caveat', cursive;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  transform: rotate(-3deg);
+  transition: all 0.3s ease;
+}
+
+.note:nth-child(2) { transform: rotate(2deg); }
+.note:nth-child(3) { transform: rotate(-1deg); }
+
+.note:hover {
+  transform: rotate(0deg) translateY(-10px);
+}

@@ -1,0 +1,38 @@
+.skills {
+  max-width: 900px;
+  margin: 120px auto;
+  padding: 40px;
+}
+
+.skills h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 52px;
+  margin-bottom: 40px;
+}
+
+.clusters {
+  display: flex;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.cluster {
+  border: 2px dashed #1f1f1f;
+  padding: 20px;
+  border-radius: 20px;
+  font-family: 'Caveat', cursive;
+  transform: rotate(-2deg);
+}
+
+.cluster h3 {
+  margin-bottom: 10px;
+}
+
+.cluster span {
+  display: inline-block;
+  margin: 6px;
+  padding: 6px 12px;
+  border: 1px solid #1f1f1f;
+  border-radius: 20px;
+  font-size: 18px;
+}

@@ -1,0 +1,48 @@
+.about-page {
+  max-width: 800px;
+  margin: 120px auto;
+  padding: 40px;
+}
+
+.about-page h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 56px;
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 18px;
+  opacity: 0.7;
+}
+
+.timeline {
+  margin-top: 60px;
+  position: relative;
+  padding-left: 40px;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  left: 10px;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background: #1f1f1f;
+  opacity: 0.4;
+}
+
+.event {
+  margin-bottom: 40px;
+  position: relative;
+}
+
+.dot {
+  position: absolute;
+  left: -6px;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  background: #1f1f1f;
+  border-radius: 50%;
+}

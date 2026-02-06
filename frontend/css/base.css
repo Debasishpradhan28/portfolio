@@ -1,0 +1,71 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #FAF7F2;
+  color: #1f1f1f;
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+@media (max-width: 768px) {
+
+    *{
+        transform: none !important;
+    }
+
+  body {
+    font-size: 15px;
+  }
+
+  .nav {
+    padding: 20px;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    gap: 16px;
+    font-size: 14px;
+  }
+
+  .hero h1 {
+    font-size: 44px;
+  }
+
+  .page {
+    padding: 60px 20px;
+  }
+
+  .notes,
+  .clusters {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .note {
+    width: 90%;
+    height: auto;
+  }
+
+  .paper {
+    width: 100%;
+    transform: rotate(0deg);
+  }
+
+  .back-btn {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+  }
+}
+button {
+  min-height: 44px; /* touch friendly */
+}

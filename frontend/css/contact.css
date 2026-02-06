@@ -1,0 +1,117 @@
+.contact-wrapper {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+  background: #faf7f2;
+}
+
+.paper {
+  width: 100%;
+  max-width: 550px;
+  background: #fffdf8;
+  padding: 50px 40px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+  border-radius: 4px;
+  transform: rotate(-1.2deg);
+  position: relative;
+}
+
+/* paper border effect */
+.paper::before {
+  content: "";
+  position: absolute;
+  inset: 8px;
+  border: 2px dashed rgba(0,0,0,0.15);
+  pointer-events: none;
+}
+
+.paper h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 46px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.field {
+  margin-bottom: 22px;
+}
+
+label {
+  display: block;
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  margin-bottom: 6px;
+}
+
+input,
+textarea {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #1f1f1f;
+  background: transparent;
+  padding: 6px 4px;
+  font-family: 'Caveat', cursive;
+  font-size: 20px;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+}
+
+button {
+  margin-top: 20px;
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  padding: 10px 26px;
+  background: transparent;
+  border: 2px solid #1f1f1f;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  transform: translateY(-2px) rotate(-1deg);
+}
+
+#formStatus {
+  margin-top: 12px;
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+}
+form.writing {
+  animation: pencilWrite 0.8s ease;
+}
+
+@keyframes pencilWrite {
+  0% { transform: rotate(0); }
+  30% { transform: rotate(-1deg); }
+  60% { transform: rotate(1deg); }
+  100% { transform: rotate(0); }
+}
+.paper {
+  perspective: 1200px;
+}
+
+.paper-inner {
+  transition: transform 1s ease, opacity 0.6s ease;
+  transform-origin: top;
+}
+
+form.sent {
+  pointer-events: none;
+}
+
+form.sent ~ #formStatus {
+  font-family: 'Caveat', cursive;
+  font-size: 22px;
+  text-align: center;
+}
+
+form.sent::after {
+  content: "✉️ Letter Sent!";
+  display: block;
+  margin-top: 20px;
+}

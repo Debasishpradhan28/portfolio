@@ -1,0 +1,20 @@
+#page-turn {
+  position: fixed;
+  inset: 0;
+  background: #faf7f2;
+  transform: translateX(100%);
+  z-index: 9999;
+}
+
+#page-turn.active {
+  animation: turnPage 0.6s ease forwards;
+}
+
+@keyframes turnPage {
+  from {
+    transform: translateX(100%) skewX(-6deg);
+  }
+  to {
+    transform: translateX(0) skewX(0);
+  }
+}
